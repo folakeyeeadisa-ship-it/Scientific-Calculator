@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Scientific Calculator</string>
+    <string name="advanced_mode">Advanced Mode</string>
+    <string name="matrix_lab">Matrix Lab</string>
+    <string name="statistics">Statistics</string>
+    <string name="permutations_combinations">Permutations &amp; Combinations</string>
+</resources>
